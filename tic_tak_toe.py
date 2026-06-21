@@ -2,18 +2,14 @@ import tkinter as tk
 from tkinter import messagebox
 import random
 
-# ==========================
-# Window Setup
-# ==========================
+
 root = tk.Tk()
 root.title("Tic-Tac-Toe")
 root.geometry("500x650")
 root.configure(bg="#1E1E2E")
 root.resizable(False, False)
 
-# ==========================
-# Game Variables
-# ==========================
+
 board = [""] * 9
 buttons = []
 
